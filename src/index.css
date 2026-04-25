@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap");
+
+:root {
+  /* Dark theme (default) */
+  --bg:       #b9d3e4;
+  --bg2:      #87b3d0;
+  --bg3:      #8caec4;
+  --card:     #1e2228;
+  --card2:    #252b34;
+  --border:   rgba(255,255,255,0.12);
+  --text:     #f0f4f8;
+  --text2:    #a8bbc8;
+  --accent:   #5bb8e8;
+  --accent2:  #3da0d4;
+  --blue:     #4a9eca;
+  --green:    #65cd97;
+  --red:      #d76868;
+  --yellow:   #f4d062;
+  --radius:   14px;
+  --shadow:   0 8px 32px rgba(0,0,0,0.25);
+}
+
+/* FIX: .light class overrides to light palette */
+.light {
+  --bg:    #b0c8d8;
+  --bg2:   #9ab8cb;
+  --bg3:   #88a8be;
+  --card:  #ffffff;
+  --card2: #f0f5f9;
+  --border: rgba(50, 34, 34, 0.1);
+  --text:  #083a86;
+  --text2: #137bc6;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse at 10% 20%, rgba(255,255,255,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 90% 80%, rgba(0,0,0,0.1) 0%, transparent 50%);
+}
+
+h1, h2, h3 { font-family: "Bebas Neue", cursive; letter-spacing: 1.5px; }
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; font-family: "DM Sans", sans-serif; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg3); }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.35); }
