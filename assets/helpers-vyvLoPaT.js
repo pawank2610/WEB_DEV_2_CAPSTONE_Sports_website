@@ -1,0 +1,1 @@
+function o(e){return new Date(e).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})}function r(e){return{Batsman:"#3b82f6",Bowler:"#ef4444","All-Rounder":"#10b981","Wicket-Keeper":"#f59e0b"}[e]||"#6b7280"}function a(e,t){const n=e+t;return n===0?0:(e/n*100).toFixed(1)}export{a,o as f,r as g};
